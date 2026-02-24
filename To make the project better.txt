@@ -1,0 +1,8 @@
+- We learned at lesson 18 to use classes. The guy said that we use a lot the "cart", so we can include classes more in the project
+
+- A lot of exercises with nice features are in the tutorial
+
+- We can make the other pages work
+
+-   // we had here "keywords", but the guy said that we don't really use that in our projects yet, so I can comeback later to work here
+For short: we can make the keywords work in our project. I put that line to clearly search that in product.js
